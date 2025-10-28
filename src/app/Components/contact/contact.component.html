@@ -1,0 +1,75 @@
+<section id="contact" class="w-full bg-gradient-to-b from-white to-purple-50 dark:from-gray-900 dark:to-gray-800 py-24 transition-colors duration-500">
+  <div class="max-w-[80rem] mx-auto px-6 lg:px-20 text-center">
+
+    <h2 class="text-5xl font-extrabold text-gray-900 dark:text-gray-100 mb-6">
+      Let’s Connect
+    </h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto">
+      Have a project in mind or just want to say hi? Fill out the form below — I’d love to hear from you.
+    </p>
+
+    <form [formGroup]="contactForm" (ngSubmit)="submitForm()" class="bg-white dark:bg-gray-800 shadow-2xl rounded-3xl p-8 md:p-12 space-y-6 transition-colors duration-500">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="relative">
+          <input type="text" formControlName="name" placeholder=" " 
+            class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+          <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+            Your Name
+          </label>
+        </div>
+
+        <div class="relative">
+          <input type="email" formControlName="email" placeholder=" "
+            class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+          <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+            Email Address
+          </label>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="relative">
+          <input type="text" formControlName="phone" placeholder=" "
+            class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+          <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+            Phone
+          </label>
+        </div>
+
+        <div class="relative">
+          <input type="text" formControlName="company" placeholder=" "
+            class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+          <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+            Company
+          </label>
+        </div>
+      </div>
+
+      <div class="relative">
+        <input type="text" formControlName="subject" placeholder=" "
+          class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500" />
+        <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+          Subject
+        </label>
+      </div>
+
+      <div class="relative">
+        <textarea formControlName="message" placeholder=" "
+          class="peer w-full border border-gray-300 dark:border-gray-600 rounded-xl px-4 pt-5 pb-3 h-40 resize-none bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+        <label class="absolute left-4 top-3 text-gray-500 dark:text-gray-300 text-sm transition-all peer-placeholder-shown:top-5 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-700 dark:peer-focus:text-gray-100 peer-focus:text-sm">
+          Your Message
+        </label>
+      </div>
+
+      <button type="submit"
+        class="bg-purple-600 text-white dark:bg-purple-500 hover:bg-purple-700 dark:hover:bg-purple-600 px-10 py-3 rounded-xl font-semibold hover:scale-105 transition-all duration-300 shadow-lg">
+        Send Message
+      </button>
+    </form>
+
+    <div class="flex justify-center gap-6 mt-12">
+     
+    </div>
+  </div>
+</section>

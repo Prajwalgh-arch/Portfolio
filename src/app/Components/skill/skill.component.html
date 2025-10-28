@@ -1,0 +1,43 @@
+<section class="py-20 bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center">
+        <span class="text-indigo-500">My</span> Skills
+      </h2>
+  
+      @for (category of categories; track category.title) {
+        <div class="mb-10">
+          <h3 class="text-2xl font-semibold mb-6 border-b pb-2 border-indigo-500/30">
+            {{ category.title }}
+          </h3>
+  
+          @if (category.skills.length > 0) {
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+              @for (skill of category.skills; track skill.id) {
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition-shadow">
+                  <div class="flex items-center justify-between mb-1">
+                    <div class="flex items-center gap-2">
+                      <i [class]="skill.icon + ' text-2xl'"></i>
+                      <span class="font-medium">{{ skill.name }}</span>
+                    </div>
+                    <span class="text-sm text-indigo-500 font-semibold">{{ skill.level }}%</span>
+                  </div>
+  
+                  <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5">
+                    <div
+                      class="bg-indigo-500 h-2.5 rounded-full transition-all duration-700 ease-out"
+                      [ngStyle]="{ width: skill.level + '%' }"
+                    ></div>
+                  </div>
+                </div>
+              }
+            </div>
+          } @else {
+            <p class="text-center italic text-gray-500 dark:text-gray-400">
+              No skills listed in this category.
+            </p>
+          }
+        </div>
+      }
+    </div>
+  </section>
+  
